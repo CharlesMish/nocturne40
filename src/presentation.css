@@ -7,7 +7,7 @@ button, select { font: inherit; }
 header { margin: 0 4vw; padding: 18px 0; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #393733; }
 .mark { font: 24px Georgia, serif; letter-spacing: -1px; text-decoration: none; }
 .edition, .eyebrow { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; }
-.edition { color: #b6afa2; }
+.edition { color: #b6afa2; font: italic 15px Georgia, serif; letter-spacing: 0; text-transform: none; }
 main { display: grid; grid-template-columns: minmax(220px, 25%) minmax(0, 1fr); align-items: center; padding: 0 4vw; }
 .intro { padding: 28px 0; }
 .eyebrow { color: #c6ae88; margin: 0 0 18px; }
@@ -38,7 +38,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visib
 noscript { display: block; padding: 16px; }
 @media (max-width: 760px) {
   header { padding: 14px 0; }
-  .edition { font-size: 9px; letter-spacing: 1px; }
+  .edition { font-size: 13px; letter-spacing: 0; }
   main { display: flex; flex-direction: column; padding: 0 4vw; }
   .intro { padding: 22px 0 0; width: 100%; text-align: center; }
   .eyebrow { font-size: 9px; margin-bottom: 8px; }
