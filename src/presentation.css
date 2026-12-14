@@ -34,6 +34,9 @@ select { min-height: 36px; padding: 6px; border: 1px solid #5b5347; border-radiu
 .instruction { text-align: center; margin: 14px 0 0; }
 footer { margin: 0 4vw; padding: 16px 0; border-top: 1px solid #393733; display: flex; justify-content: space-between; align-items: start; gap: 24px; color: #b6afa2; font-size: 11px; line-height: 1.5; }
 details { max-width: 510px; } summary { cursor: pointer; color: #ddc49e; }
+summary { list-style: none; } summary::-webkit-details-marker { display: none; }
+summary::before { content: ""; display: inline-block; width: 5px; height: 5px; margin: 0 9px 2px 1px; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(-45deg); transition: transform 160ms ease; }
+details[open] > summary::before { transform: rotate(45deg); margin-bottom: 3px; }
 button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid #e5c89d; outline-offset: 4px; }
 noscript { display: block; padding: 16px; }
 @media (max-width: 760px) {
