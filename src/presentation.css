@@ -53,3 +53,12 @@ noscript { display: block; padding: 16px; }
   .finish-control span { flex-basis: 100%; text-align: center; }
   footer { flex-direction: column; gap: 12px; }
 }
+
+/* curator 2026-12-28: tabular gilt specification values with quieter ledger rules */
+dl div {
+  border-top-color: #2b2926;
+}
+dd {
+  color: #ddc49e;
+  font-variant-numeric: tabular-nums;
+}
