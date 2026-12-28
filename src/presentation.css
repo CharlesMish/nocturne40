@@ -53,3 +53,13 @@ noscript { display: block; padding: 16px; }
   .finish-control span { flex-basis: 100%; text-align: center; }
   footer { flex-direction: column; gap: 12px; }
 }
+
+/* curator 2026-12-28: quiet bronze active-view band with top and bottom hairlines */
+.views button[aria-pressed="true"] {
+  border-color: transparent;
+  border-top-color: #8f7754;
+  border-bottom-color: #8f7754;
+  border-radius: 0;
+  background: rgba(121, 102, 74, 0.16);
+  color: #eed4aa;
+}
